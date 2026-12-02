@@ -12,7 +12,7 @@
 #include "updaterelease.h"
 
 #define REPO "kairadio"
-#define NRO_NAME "KaiRadio.nro"
+#define NRO_NAME UPDATE_NRO
 #define RELEASE_URL "https://api.github.com/repos/" UPDATE_OWNER "/" REPO "/releases/latest"
 #define ANSWER_MAX (512u * 1024)
 #define THREAD_STACK (512 * 1024)  // curl runs on it.
